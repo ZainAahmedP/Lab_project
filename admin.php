@@ -1,0 +1,8 @@
+<?php
+include 'db.php';
+if (!isset($_SESSION['user_id']) || $_SESSION['role'] !== 'admin') {
+    header('Location: login.php');
+    exit();
+}
+header('Location: admin_dashboard.php');
+exit();
